@@ -1,0 +1,31 @@
+name: Suggest a freebie
+description: A free app, trial, student offer, course or event that Freebie Hub should list.
+title: "Suggestion: "
+labels: [suggestion]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: What is it?
+      placeholder: e.g. Notion free plan for students
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Official link
+      description: The company's own page (https), not a coupon site.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What do you get, and is there a catch?
+      description: For example "free for 1 year with a university email" or "needs a payment card".
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Countries (optional)
+      placeholder: Worldwide, or e.g. Egypt and Saudi Arabia

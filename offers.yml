@@ -1,0 +1,1553 @@
+# Freebie Hub offer list: checked by hand.
+#
+# Edit this file right here on GitHub (pencil icon), then "Commit changes".
+# GitHub checks every offer. If something is wrong, the Actions tab shows a red X and explains what to fix,
+# and nothing is published. If all is well, the app sees the change within about 3 hours.
+#
+# Fields (copy an existing offer and change it):
+#   id          unique, lowercase letters, digits and dashes, e.g. canva-pro-trial (never reuse an old id)
+#   title       short name, at most 90 characters       title_ar   the same in Arabic (optional but recommended)
+#   provider    the company, e.g. Canva
+#   category    apps, tech, shopping, courses, health, entertainment, services or events
+#   type        free, trial, student-free, student-discount or event
+#   summary     what you get and the catch, at most 420 characters      summary_ar   Arabic (recommended)
+#   needs       none, account, school-email or student-proof (student offers must say school-email or student-proof)
+#   card        true when a payment card is needed (every trial must have card: true)
+#   trial_days  trials only: length of the trial in days
+#   discount    student-discount only: percent off, e.g. 50
+#   ends        last day of the offer, e.g. 2026-12-31 (leave out if it has no end). Ended offers are hidden automatically.
+#   where       worldwide, selected, or a list of country codes like [EG, SA]
+#   url         the official https page
+#   checked     the date you last opened the page and confirmed the offer, e.g. 2026-11-27
+#   tags        a few search words
+#   event       events only: starts, ends, mode (online or in-person), country (EG), city, city_ar, venue
+#               a repeating event has schedule and schedule_ar instead of dates
+#
+# Conferences, DevFests and CTF competitions are added automatically every 6 hours; do not add them here
+# unless you want to describe one yourself (an entry here always wins over the automatic one).
+
+offers:
+  - id: github-student-pack
+    title: GitHub Student Developer Pack
+    title_ar: حزمة GitHub للطلاب المطورين
+    provider: GitHub
+    category: apps
+    type: student-free
+    summary: Dozens of developer tools free while you study, including GitHub Pro, GitHub Copilot for students, JetBrains IDEs, 1Password for 2 years and 3 months of DataCamp.
+    summary_ar: عشرات أدوات البرمجة مجاناً طوال فترة دراستك، منها GitHub Pro وGitHub Copilot للطلاب وبرامج JetBrains و1Password لمدة سنتين وDataCamp لمدة 3 أشهر.
+    needs: student-proof
+    card: false
+    url: https://education.github.com/pack
+    checked: 2026-11-17
+    tags:
+      - coding
+      - developer
+      - copilot
+      - ai
+      - cloud
+  - id: jetbrains-student
+    title: All JetBrains coding apps
+    title_ar: كل برامج البرمجة من JetBrains
+    provider: JetBrains
+    category: apps
+    type: student-free
+    summary: IntelliJ IDEA Ultimate, PyCharm, Rider and every other JetBrains IDE free for one year, renewable while you study. Apply with a university email, an ISIC card or the GitHub Student Pack. Not for paid work.
+    summary_ar: IntelliJ IDEA Ultimate وPyCharm وRider وكل برامج JetBrains مجاناً لمدة سنة قابلة للتجديد طوال الدراسة. قدّم ببريد جامعي أو بطاقة ISIC أو حزمة GitHub للطلاب. لا يُسمح باستخدامها في عمل مدفوع.
+    needs: student-proof
+    card: false
+    url: https://www.jetbrains.com/community/education/
+    checked: 2026-11-17
+    tags:
+      - coding
+      - developer
+      - ide
+      - python
+      - java
+  - id: figma-education
+    title: Figma Professional for students
+    title_ar: فيجما الاحترافي للطلاب
+    provider: Figma
+    category: apps
+    type: student-free
+    summary: University students get the Figma Professional plan free for one year, then verify again. You need a school email; verification goes through SheerID.
+    summary_ar: طلاب الجامعات يحصلون على خطة Figma الاحترافية مجاناً لمدة سنة ثم يعيدون التحقق. تحتاج بريداً جامعياً، والتحقق يتم عبر SheerID.
+    needs: school-email
+    card: false
+    url: https://www.figma.com/education/
+    checked: 2026-11-17
+    tags:
+      - design
+      - ui
+      - ux
+      - prototype
+  - id: notion-education
+    title: Notion Education Plan
+    title_ar: خطة Notion التعليمية
+    provider: Notion
+    category: apps
+    type: student-free
+    summary: Plus-level Notion free for university students, plus 50% off the Notion AI add-on. Your university email must be the main email on your Notion account; student IDs are not accepted.
+    summary_ar: خطة Notion بمستوى Plus مجاناً لطلاب الجامعات، مع خصم 50% على إضافة Notion AI. يجب أن يكون بريدك الجامعي هو البريد الأساسي في الحساب، ولا تُقبل بطاقة الطالب.
+    needs: school-email
+    card: false
+    url: https://www.notion.com/students
+    checked: 2026-11-17
+    tags:
+      - notes
+      - productivity
+      - ai
+      - study
+  - id: autodesk-education
+    title: Autodesk software for students
+    title_ar: برامج Autodesk للطلاب
+    provider: Autodesk
+    category: apps
+    type: student-free
+    summary: AutoCAD, Fusion, Revit, Maya, 3ds Max and more free for one year, renewable while you study. Sign up with your school email and upload proof if asked.
+    summary_ar: AutoCAD وFusion وRevit وMaya و3ds Max وغيرها مجاناً لمدة سنة قابلة للتجديد طوال الدراسة. سجّل ببريدك الجامعي وارفع إثبات القيد إذا طُلب منك.
+    needs: student-proof
+    card: false
+    url: https://www.autodesk.com/education/home
+    checked: 2026-11-17
+    tags:
+      - engineering
+      - 3d
+      - cad
+      - architecture
+      - design
+  - id: unity-student
+    title: Unity Student plan
+    title_ar: خطة Unity للطلاب
+    provider: Unity
+    category: apps
+    type: student-free
+    summary: The Unity Pro editor free for students aged 16 and over, with a free Odin Inspector licence and a Synty asset bundle for making games.
+    summary_ar: محرر Unity Pro مجاناً للطلاب من عمر 16 سنة فأكثر، مع ترخيص Odin Inspector مجاني وحزمة أصول Synty لصناعة الألعاب.
+    needs: student-proof
+    card: false
+    url: https://unity.com/products/unity-student
+    checked: 2026-11-17
+    tags:
+      - games
+      - gamedev
+      - 3d
+      - coding
+  - id: google-ai-plus-students
+    title: Google AI Plus free for 12 months
+    title_ar: Google AI Plus مجاناً لمدة 12 شهراً
+    provider: Google
+    category: apps
+    type: student-free
+    summary: University students aged 18+ in more than 140 countries get a year of Google AI Plus free, with higher Gemini limits and 400 GB of storage. Students in the US get AI Pro instead. Claim it before 31 December 2026.
+    summary_ar: طلاب الجامعات من عمر 18 سنة فأكثر في أكثر من 140 دولة يحصلون على سنة مجانية من Google AI Plus، بحدود أعلى في Gemini ومساحة 400 جيجابايت. طلاب الولايات المتحدة يحصلون على AI Pro. فعّل العرض قبل 31 ديسمبر 2026.
+    needs: student-proof
+    card: false
+    ends: 2026-12-31
+    url: https://gemini.google.com/students
+    checked: 2026-11-17
+    tags:
+      - ai
+      - gemini
+      - storage
+      - study
+  - id: office-365-education
+    title: Office 365 Education
+    title_ar: أوفيس 365 التعليمي
+    provider: Microsoft
+    category: apps
+    type: student-free
+    summary: Word, Excel, PowerPoint and OneNote on the web plus Teams, free with your school email if your school takes part. Microsoft has stopped adding new schools to this plan, so check with your university first.
+    summary_ar: Word وExcel وPowerPoint وOneNote على الويب بالإضافة إلى Teams، مجاناً ببريدك الجامعي إذا كانت جامعتك مشتركة. توقفت مايكروسوفت عن ضم جامعات جديدة لهذه الخطة، فاسأل جامعتك أولاً.
+    needs: school-email
+    card: false
+    url: https://www.microsoft.com/en-us/education/products/office
+    checked: 2026-11-17
+    tags:
+      - office
+      - word
+      - excel
+      - powerpoint
+      - study
+  - id: azure-for-students
+    title: Azure for Students, $100 cloud credit
+    title_ar: Azure للطلاب، رصيد سحابي 100 دولار
+    provider: Microsoft
+    category: services
+    type: student-free
+    summary: US$100 of Microsoft Azure credit to use within 12 months, plus free cloud services, with no payment card. For students aged 18+; renew each year you are still a student.
+    summary_ar: رصيد 100 دولار في Microsoft Azure لاستخدامه خلال 12 شهراً مع خدمات سحابية مجانية، بدون بطاقة دفع. للطلاب من عمر 18 سنة فأكثر، ويُجدد كل سنة دراسية.
+    needs: school-email
+    card: false
+    url: https://azure.microsoft.com/en-us/pricing/offers/ms-azr-0170p
+    checked: 2026-11-17
+    tags:
+      - cloud
+      - hosting
+      - developer
+      - servers
+  - id: adobe-cc-students
+    title: Adobe Creative Cloud Pro student price
+    title_ar: سعر الطلاب لـ Adobe Creative Cloud Pro
+    provider: Adobe
+    category: apps
+    type: student-discount
+    summary: Students and teachers pay about 70% less for the first year of Creative Cloud Pro, which includes Photoshop, Illustrator, Premiere Pro and more. The exact price depends on your country and rises after the first year.
+    summary_ar: الطلاب والمعلمون يدفعون أقل بنحو 70% في السنة الأولى من Creative Cloud Pro الذي يضم Photoshop وIllustrator وPremiere Pro وغيرها. السعر الدقيق حسب دولتك ويرتفع بعد السنة الأولى.
+    needs: student-proof
+    card: true
+    discount: 70
+    url: https://www.adobe.com/creativecloud/buy/students.html
+    checked: 2026-11-17
+    tags:
+      - design
+      - photoshop
+      - video
+      - editing
+  - id: canva-free
+    title: Canva free plan
+    title_ar: خطة Canva المجانية
+    provider: Canva
+    category: apps
+    type: free
+    summary: Design posts, thumbnails, CVs and presentations with millions of free templates and 5 GB of storage. Free forever with an account.
+    summary_ar: صمّم المنشورات والصور المصغرة والسير الذاتية والعروض بملايين القوالب المجانية ومساحة 5 جيجابايت. مجاني دائماً بحساب.
+    needs: account
+    card: false
+    url: https://www.canva.com
+    checked: 2026-11-17
+    tags:
+      - design
+      - social
+      - thumbnails
+      - cv
+  - id: obs-studio
+    title: OBS Studio
+    title_ar: OBS Studio
+    provider: OBS Project
+    category: apps
+    type: free
+    summary: Free, open-source app for recording your screen and streaming to Twitch, YouTube and Kick. No watermark, no limits.
+    summary_ar: برنامج مجاني ومفتوح المصدر لتسجيل الشاشة والبث على Twitch وYouTube وKick. بدون علامة مائية وبدون حدود.
+    needs: none
+    card: false
+    url: https://obsproject.com
+    checked: 2026-11-17
+    tags:
+      - streaming
+      - gaming
+      - recording
+      - video
+  - id: davinci-resolve
+    title: DaVinci Resolve (free version)
+    title_ar: DaVinci Resolve (النسخة المجانية)
+    provider: Blackmagic Design
+    category: apps
+    type: free
+    summary: Professional video editing, colour correction and audio tools for Windows, Mac and Linux. The free version is enough for most YouTube and TikTok work.
+    summary_ar: مونتاج فيديو احترافي وتصحيح ألوان وأدوات صوت لويندوز وماك ولينكس. النسخة المجانية تكفي لمعظم أعمال يوتيوب وتيك توك.
+    needs: none
+    card: false
+    url: https://www.blackmagicdesign.com/products/davinciresolve
+    checked: 2026-11-17
+    tags:
+      - video
+      - editing
+      - youtube
+      - tiktok
+  - id: blender
+    title: Blender
+    title_ar: Blender
+    provider: Blender Foundation
+    category: apps
+    type: free
+    summary: Free, open-source 3D modelling, animation and rendering, used for games, films and 3D printing.
+    summary_ar: برنامج مجاني ومفتوح المصدر للنمذجة ثلاثية الأبعاد والتحريك والإظهار، يُستخدم في الألعاب والأفلام والطباعة ثلاثية الأبعاد.
+    needs: none
+    card: false
+    url: https://www.blender.org
+    checked: 2026-11-17
+    tags:
+      - 3d
+      - animation
+      - gamedev
+      - design
+  - id: krita
+    title: Krita
+    title_ar: Krita
+    provider: Krita Foundation
+    category: apps
+    type: free
+    summary: Free digital painting and drawing app for artists, with brushes, layers and animation tools.
+    summary_ar: برنامج رسم رقمي مجاني للفنانين، فيه فرش وطبقات وأدوات تحريك.
+    needs: none
+    card: false
+    url: https://krita.org
+    checked: 2026-11-17
+    tags:
+      - drawing
+      - art
+      - design
+      - animation
+  - id: vs-code
+    title: Visual Studio Code
+    title_ar: Visual Studio Code
+    provider: Microsoft
+    category: apps
+    type: free
+    summary: Free code editor for every major programming language, with thousands of free extensions.
+    summary_ar: محرر أكواد مجاني لكل لغات البرمجة الشائعة، مع آلاف الإضافات المجانية.
+    needs: none
+    card: false
+    url: https://code.visualstudio.com
+    checked: 2026-11-17
+    tags:
+      - coding
+      - developer
+      - editor
+  - id: libreoffice
+    title: LibreOffice
+    title_ar: LibreOffice
+    provider: The Document Foundation
+    category: apps
+    type: free
+    summary: A free office suite that opens and saves Word, Excel and PowerPoint files, with Arabic support.
+    summary_ar: حزمة مكتبية مجانية تفتح وتحفظ ملفات Word وExcel وPowerPoint وتدعم العربية.
+    needs: none
+    card: false
+    url: https://www.libreoffice.org
+    checked: 2026-11-17
+    tags:
+      - office
+      - word
+      - excel
+      - study
+  - id: obsidian
+    title: Obsidian
+    title_ar: Obsidian
+    provider: Obsidian
+    category: apps
+    type: free
+    summary: A free note-taking app that keeps your notes as files on your own device. Paid sync is optional.
+    summary_ar: تطبيق ملاحظات مجاني يحفظ ملاحظاتك كملفات على جهازك. المزامنة المدفوعة اختيارية.
+    needs: none
+    card: false
+    url: https://obsidian.md
+    checked: 2026-11-17
+    tags:
+      - notes
+      - study
+      - productivity
+  - id: anki
+    title: Anki flashcards
+    title_ar: بطاقات Anki للمذاكرة
+    provider: Anki
+    category: apps
+    type: free
+    summary: Free flashcards that show each card just before you would forget it. Great for exams, languages and medicine. Free on Android, Windows, Mac and the web.
+    summary_ar: بطاقات مراجعة مجانية تعرض كل بطاقة قبل أن تنساها مباشرة. ممتازة للامتحانات واللغات والطب. مجانية على أندرويد وويندوز وماك والويب.
+    needs: none
+    card: false
+    url: https://apps.ankiweb.net
+    checked: 2026-11-17
+    tags:
+      - study
+      - flashcards
+      - languages
+      - exams
+  - id: google-colab
+    title: Google Colab
+    title_ar: Google Colab
+    provider: Google
+    category: services
+    type: free
+    summary: Run Python notebooks in your browser for free, with limited free GPU time for AI and data projects.
+    summary_ar: شغّل دفاتر بايثون في المتصفح مجاناً، مع وقت محدود مجاني على كروت GPU لمشاريع الذكاء الاصطناعي والبيانات.
+    needs: account
+    card: false
+    url: https://colab.research.google.com
+    checked: 2026-11-17
+    tags:
+      - python
+      - ai
+      - data
+      - gpu
+  - id: github-pages
+    title: GitHub Pages website hosting
+    title_ar: استضافة مواقع GitHub Pages
+    provider: GitHub
+    category: services
+    type: free
+    summary: Host a portfolio, CV or project website for free from a public GitHub repository, with a free https address.
+    summary_ar: استضف موقع أعمالك أو سيرتك الذاتية أو مشروعك مجاناً من مستودع GitHub عام، مع عنوان https مجاني.
+    needs: account
+    card: false
+    url: https://pages.github.com
+    checked: 2026-11-17
+    tags:
+      - hosting
+      - website
+      - portfolio
+      - developer
+  - id: cloudflare-free
+    title: Cloudflare free plan
+    title_ar: خطة Cloudflare المجانية
+    provider: Cloudflare
+    category: services
+    type: free
+    summary: Free DNS, https and attack protection that also makes your website faster.
+    summary_ar: DNS وhttps وحماية من الهجمات مجاناً، كما يجعل موقعك أسرع.
+    needs: account
+    card: false
+    url: https://www.cloudflare.com/plans/free/
+    checked: 2026-11-17
+    tags:
+      - hosting
+      - website
+      - security
+      - developer
+  - id: firebase-spark
+    title: Firebase free plan
+    title_ar: خطة Firebase المجانية
+    provider: Google
+    category: services
+    type: free
+    summary: Free login, database and hosting for small apps and student projects, within generous monthly limits.
+    summary_ar: تسجيل دخول وقاعدة بيانات واستضافة مجانية للتطبيقات الصغيرة ومشاريع الطلاب، ضمن حدود شهرية كبيرة.
+    needs: account
+    card: false
+    url: https://firebase.google.com/pricing
+    checked: 2026-11-17
+    tags:
+      - developer
+      - database
+      - apps
+      - hosting
+  - id: canva-pro-trial
+    title: Canva Pro free trial
+    title_ar: تجربة Canva Pro المجانية
+    provider: Canva
+    category: apps
+    type: trial
+    summary: Try Canva Pro free for 30 days, including premium templates, background remover and 100 GB storage. A payment method is usually required and you are charged when the trial ends unless you cancel.
+    summary_ar: جرّب Canva Pro مجاناً 30 يوماً، مع القوالب المميزة وإزالة الخلفية ومساحة 100 جيجابايت. غالباً تحتاج وسيلة دفع، ويُخصم المبلغ بعد انتهاء التجربة إذا لم تلغِ.
+    needs: account
+    card: true
+    trial_days: 30
+    url: https://www.canva.com/pro/
+    checked: 2026-11-17
+    tags:
+      - design
+      - social
+      - thumbnails
+  - id: linkedin-premium-trial
+    title: LinkedIn Premium free month
+    title_ar: شهر مجاني من LinkedIn Premium
+    provider: LinkedIn
+    category: services
+    type: trial
+    summary: One month of LinkedIn Premium, including LinkedIn Learning courses. A valid card is required; cancel at least one day before the billing date. One trial per account each year.
+    summary_ar: شهر من LinkedIn Premium يشمل دورات LinkedIn Learning. تحتاج بطاقة صالحة، ويجب الإلغاء قبل موعد الخصم بيوم على الأقل. تجربة واحدة لكل حساب في السنة.
+    needs: account
+    card: true
+    trial_days: 30
+    url: https://www.linkedin.com/premium/products/
+    checked: 2026-11-17
+    tags:
+      - career
+      - jobs
+      - courses
+      - cv
+  - id: adobe-cc-trial
+    title: Adobe Creative Cloud free trial
+    title_ar: تجربة Adobe Creative Cloud المجانية
+    provider: Adobe
+    category: apps
+    type: trial
+    summary: Try Photoshop, Illustrator, Premiere Pro and the other Creative Cloud apps free for 7 days. A payment method is required.
+    summary_ar: جرّب Photoshop وIllustrator وPremiere Pro وباقي تطبيقات Creative Cloud مجاناً لمدة 7 أيام. تحتاج وسيلة دفع.
+    needs: account
+    card: true
+    trial_days: 7
+    url: https://www.adobe.com/creativecloud/plans.html
+    checked: 2026-11-17
+    tags:
+      - design
+      - photoshop
+      - video
+      - editing
+  - id: coursera-plus-trial
+    title: Coursera Plus free trial
+    title_ar: تجربة Coursera Plus المجانية
+    provider: Coursera
+    category: courses
+    type: trial
+    summary: Unlimited access to thousands of Coursera courses and certificates for a short trial, usually 7 days. A payment method is required. Do not start it while a financial aid application is pending.
+    summary_ar: وصول غير محدود لآلاف دورات وشهادات Coursera لفترة تجربة قصيرة، عادة 7 أيام. تحتاج وسيلة دفع. لا تبدأها أثناء انتظار رد على طلب منحة مالية.
+    needs: account
+    card: true
+    trial_days: 7
+    url: https://www.coursera.org/courseraplus
+    checked: 2026-11-17
+    tags:
+      - courses
+      - certificates
+      - career
+  - id: microsoft-365-trial
+    title: Microsoft 365 free month
+    title_ar: شهر مجاني من Microsoft 365
+    provider: Microsoft
+    category: apps
+    type: trial
+    summary: One month of the desktop Word, Excel, PowerPoint and Outlook apps plus 1 TB of OneDrive storage. A payment method is required.
+    summary_ar: شهر من تطبيقات Word وExcel وPowerPoint وOutlook للكمبيوتر مع مساحة 1 تيرابايت على OneDrive. تحتاج وسيلة دفع.
+    needs: account
+    card: true
+    trial_days: 30
+    url: https://www.microsoft.com/en-us/microsoft-365/try
+    checked: 2026-11-17
+    tags:
+      - office
+      - word
+      - excel
+      - storage
+  - id: spotify-premium-trial
+    title: Spotify Premium free trial
+    title_ar: تجربة Spotify Premium المجانية
+    provider: Spotify
+    category: services
+    type: trial
+    summary: Ad-free music and offline listening, usually free for the first month for new Premium members. The length and price differ by country, and a payment method is required.
+    summary_ar: موسيقى بدون إعلانات واستماع بدون إنترنت، عادة مجاناً في الشهر الأول للمشتركين الجدد. المدة والسعر يختلفان حسب الدولة، وتحتاج وسيلة دفع.
+    needs: account
+    card: true
+    trial_days: 30
+    url: https://www.spotify.com/premium/
+    checked: 2026-11-17
+    tags:
+      - music
+      - streaming
+  - id: cs50x
+    title: Harvard CS50 Introduction to Computer Science
+    title_ar: مقدمة علوم الحاسب CS50 من هارفارد
+    provider: Harvard University
+    category: courses
+    type: free
+    summary: Harvard's famous beginner course in C, Python, SQL and web programming. Free to take, and you can earn a free CS50 certificate. Only the edX verified certificate costs money.
+    summary_ar: دورة هارفارد الشهيرة للمبتدئين في C وبايثون وSQL وبرمجة الويب. مجانية، ويمكنك الحصول على شهادة CS50 مجانية. شهادة edX الموثقة فقط هي المدفوعة.
+    needs: none
+    card: false
+    url: https://cs50.harvard.edu/x/
+    checked: 2026-11-17
+    tags:
+      - coding
+      - python
+      - computer science
+      - certificate
+  - id: freecodecamp
+    title: freeCodeCamp certifications
+    title_ar: شهادات freeCodeCamp
+    provider: freeCodeCamp
+    category: courses
+    type: free
+    summary: Learn web development, JavaScript, Python and data analysis by building projects, and earn free certifications.
+    summary_ar: تعلّم تطوير المواقع وجافاسكريبت وبايثون وتحليل البيانات ببناء مشاريع، واحصل على شهادات مجانية.
+    needs: account
+    card: false
+    url: https://www.freecodecamp.org
+    checked: 2026-11-17
+    tags:
+      - coding
+      - web
+      - javascript
+      - python
+      - certificate
+  - id: coursera-financial-aid
+    title: Coursera financial aid
+    title_ar: المنحة المالية في Coursera
+    provider: Coursera
+    category: courses
+    type: free
+    summary: Most Coursera courses no longer have a free audit option, but you can apply for financial aid on a course page to get it and its certificate free. Apply for one course at a time; a decision takes up to about two weeks.
+    summary_ar: معظم دورات Coursera لم تعد متاحة للمشاهدة المجانية، لكن يمكنك التقديم على منحة مالية من صفحة الدورة للحصول عليها وعلى شهادتها مجاناً. قدّم على دورة واحدة في كل مرة، والرد يستغرق حتى أسبوعين تقريباً.
+    needs: account
+    card: false
+    url: https://www.coursera.org
+    checked: 2026-11-17
+    tags:
+      - courses
+      - certificates
+      - google
+      - ibm
+      - career
+  - id: edx-audit
+    title: edX free audit and financial assistance
+    title_ar: المشاهدة المجانية والمساعدة المالية في edX
+    provider: edX
+    category: courses
+    type: free
+    summary: Watch lectures from Harvard, MIT and other universities free on the audit track. Free access is time-limited and has no certificate; financial assistance can reduce the certificate price.
+    summary_ar: شاهد محاضرات هارفارد وMIT وجامعات أخرى مجاناً بخيار المشاهدة. الوصول المجاني محدود المدة وبدون شهادة، والمساعدة المالية تخفض سعر الشهادة.
+    needs: account
+    card: false
+    url: https://www.edx.org
+    checked: 2026-11-17
+    tags:
+      - courses
+      - university
+      - harvard
+      - mit
+  - id: edraak
+    title: Edraak free Arabic courses
+    title_ar: دورات إدراك المجانية بالعربية
+    provider: Edraak
+    category: courses
+    type: free
+    summary: The largest free Arabic course platform, with courses in technology, business, languages and personal skills, some translated from Harvard and MIT.
+    summary_ar: أكبر منصة دورات عربية مجانية، فيها دورات في التقنية والأعمال واللغات والمهارات الشخصية، بعضها مترجم من هارفارد وMIT.
+    needs: account
+    card: false
+    url: https://www.edraak.org
+    checked: 2026-11-17
+    tags:
+      - arabic
+      - courses
+      - skills
+      - languages
+  - id: kaggle
+    title: Kaggle courses, data and free GPUs
+    title_ar: دورات Kaggle وبياناتها وكروت GPU مجانية
+    provider: Kaggle (Google)
+    category: courses
+    type: free
+    summary: Short hands-on courses in Python, machine learning and AI with free certificates, plus public datasets, competitions and about 30 hours of free GPU time each week.
+    summary_ar: دورات عملية قصيرة في بايثون وتعلم الآلة والذكاء الاصطناعي بشهادات مجانية، مع بيانات عامة ومسابقات ونحو 30 ساعة مجانية على GPU كل أسبوع.
+    needs: account
+    card: false
+    url: https://www.kaggle.com/learn
+    checked: 2026-11-17
+    tags:
+      - ai
+      - python
+      - data
+      - machine learning
+      - certificate
+  - id: aws-educate
+    title: AWS Educate cloud training
+    title_ar: تدريب AWS Educate السحابي
+    provider: Amazon Web Services
+    category: courses
+    type: free
+    summary: Free self-paced cloud and AI training with hands-on labs and digital badges. Sign up with any email from age 13; no payment card needed.
+    summary_ar: تدريب ذاتي مجاني في الحوسبة السحابية والذكاء الاصطناعي مع معامل عملية وشارات رقمية. سجّل بأي بريد من عمر 13 سنة، بدون بطاقة دفع.
+    needs: account
+    card: false
+    url: https://aws.amazon.com/education/awseducate/
+    checked: 2026-11-17
+    tags:
+      - cloud
+      - aws
+      - career
+      - certificate
+  - id: microsoft-learn
+    title: Microsoft Learn
+    title_ar: Microsoft Learn
+    provider: Microsoft
+    category: courses
+    type: free
+    summary: Free training paths for Azure, AI, data, Power BI and coding, with practice assessments for Microsoft certifications.
+    summary_ar: مسارات تدريب مجانية في Azure والذكاء الاصطناعي والبيانات وPower BI والبرمجة، مع اختبارات تدريبية لشهادات مايكروسوفت.
+    needs: account
+    card: false
+    url: https://learn.microsoft.com/en-us/training/
+    checked: 2026-11-17
+    tags:
+      - cloud
+      - ai
+      - data
+      - career
+  - id: hugging-face-learn
+    title: Hugging Face AI courses
+    title_ar: دورات الذكاء الاصطناعي من Hugging Face
+    provider: Hugging Face
+    category: courses
+    type: free
+    summary: Free courses on language models, AI agents and deep learning, where you build working projects; several include free certificates.
+    summary_ar: دورات مجانية في نماذج اللغة ووكلاء الذكاء الاصطناعي والتعلم العميق تبني فيها مشاريع حقيقية، وبعضها بشهادات مجانية.
+    needs: account
+    card: false
+    url: https://huggingface.co/learn
+    checked: 2026-11-17
+    tags:
+      - ai
+      - agents
+      - machine learning
+      - certificate
+  - id: elements-of-ai
+    title: Elements of AI
+    title_ar: أساسيات الذكاء الاصطناعي Elements of AI
+    provider: University of Helsinki
+    category: courses
+    type: free
+    summary: A free beginner course on what AI is and how it works, with no coding needed and a free certificate.
+    summary_ar: دورة مجانية للمبتدئين عن ماهية الذكاء الاصطناعي وطريقة عمله، بدون برمجة وبشهادة مجانية.
+    needs: account
+    card: false
+    url: https://www.elementsofai.com
+    checked: 2026-11-17
+    tags:
+      - ai
+      - beginner
+      - certificate
+  - id: mit-ocw
+    title: MIT OpenCourseWare
+    title_ar: مقررات MIT المفتوحة
+    provider: MIT
+    category: courses
+    type: free
+    summary: Lecture videos, notes and exams from thousands of real MIT courses, free with no sign-up.
+    summary_ar: فيديوهات محاضرات وملاحظات وامتحانات من آلاف مقررات MIT الحقيقية، مجاناً وبدون تسجيل.
+    needs: none
+    card: false
+    url: https://ocw.mit.edu
+    checked: 2026-11-17
+    tags:
+      - university
+      - engineering
+      - math
+      - science
+  - id: khan-academy
+    title: Khan Academy
+    title_ar: أكاديمية خان
+    provider: Khan Academy
+    category: courses
+    type: free
+    summary: Free lessons and practice in maths, science, economics and computing, from basics to university level.
+    summary_ar: دروس وتمارين مجانية في الرياضيات والعلوم والاقتصاد والحوسبة، من الأساسيات حتى المستوى الجامعي.
+    needs: none
+    card: false
+    url: https://www.khanacademy.org
+    checked: 2026-11-17
+    tags:
+      - math
+      - science
+      - study
+      - exams
+  - id: advent-of-code-2026
+    title: Advent of Code 2026
+    title_ar: Advent of Code 2026
+    provider: Advent of Code
+    category: events
+    type: free
+    summary: A free online coding puzzle every day from 1 to 12 December. Any programming language, any level; join private leaderboards with friends.
+    summary_ar: لغز برمجي مجاني على الإنترنت كل يوم من 1 إلى 12 ديسمبر. بأي لغة برمجة وأي مستوى، ويمكنك إنشاء لوحة نتائج خاصة مع أصدقائك.
+    needs: account
+    card: false
+    url: https://adventofcode.com
+    checked: 2026-11-17
+    tags:
+      - coding
+      - puzzles
+      - competition
+    event:
+      starts: 2026-12-01
+      ends: 2026-12-12
+      mode: online
+  - id: devfest-cairo-2026
+    title: DevFest Cairo 2026
+    title_ar: DevFest القاهرة 2026
+    provider: GDG Cairo
+    category: events
+    type: free
+    summary: Egypt's biggest community developer conference, run by Google Developer Group Cairo, with talks on AI, Android, Flutter and cloud. Register (RSVP) on the event page.
+    summary_ar: أكبر مؤتمر مجتمعي للمطورين في مصر، تنظمه مجموعة مطوري جوجل بالقاهرة، مع محاضرات في الذكاء الاصطناعي وأندرويد وFlutter والسحابة. سجّل حضورك من صفحة الفعالية.
+    needs: account
+    card: false
+    url: https://gdg.community.dev/events/details/google-gdg-cairo-presents-devfest-cairo-2026/
+    checked: 2026-11-17
+    tags:
+      - coding
+      - android
+      - flutter
+      - ai
+      - networking
+    event:
+      starts: 2026-12-19
+      ends: 2026-12-19
+      mode: in-person
+      country: EG
+      city: Cairo
+      city_ar: القاهرة
+      venue: The GrEEK Campus, Downtown
+  - id: cairo-book-fair-2027
+    title: Cairo International Book Fair 2027
+    title_ar: معرض القاهرة الدولي للكتاب 2027
+    provider: General Egyptian Book Organization
+    category: events
+    type: event
+    summary: The 58th edition of one of the Arab world's biggest book fairs, with Qatar as guest of honour, hundreds of publishers, signings and talks. Entry tickets cost 5 EGP in recent years and can be booked online.
+    summary_ar: الدورة الثامنة والخمسون من أكبر معارض الكتب في العالم العربي، وقطر ضيف الشرف، مع مئات دور النشر وحفلات التوقيع والندوات. تذكرة الدخول كانت بـ 5 جنيهات في السنوات الأخيرة ويمكن حجزها أونلاين.
+    needs: none
+    card: false
+    url: https://www.cairobookfair.gebo.gov.eg
+    checked: 2026-11-17
+    tags:
+      - books
+      - reading
+      - culture
+    event:
+      starts: 2027-01-20
+      ends: 2027-02-02
+      mode: in-person
+      country: EG
+      city: New Cairo
+      city_ar: القاهرة الجديدة
+      venue: Egypt International Exhibition Center
+  - id: mlh-global-hack-week
+    title: MLH Global Hack Week
+    title_ar: أسبوع البرمجة العالمي MLH
+    provider: Major League Hacking
+    category: events
+    type: free
+    summary: A free online hackathon week almost every month, with live workshops, challenges and digital prizes. Open to anyone aged 13 and over, anywhere.
+    summary_ar: أسبوع هاكاثون مجاني على الإنترنت كل شهر تقريباً، مع ورش مباشرة وتحديات وجوائز رقمية. مفتوح لأي شخص من عمر 13 سنة في أي مكان.
+    needs: account
+    card: false
+    url: https://ghw.mlh.com
+    checked: 2026-11-17
+    tags:
+      - coding
+      - hackathon
+      - competition
+  - id: imagine-cup-2027
+    title: Microsoft Imagine Cup 2027
+    title_ar: مسابقة Imagine Cup 2027 من مايكروسوفت
+    provider: Microsoft for Startups
+    category: events
+    type: free
+    summary: Microsoft's global startup competition, free to enter, with a category for student founders, cash prizes and Azure credits. Founders must be 18+. Applications close 28 February 2027; check the official rules for each category.
+    summary_ar: مسابقة مايكروسوفت العالمية للشركات الناشئة، دخولها مجاني، وفيها فئة للطلاب المؤسسين وجوائز مالية ورصيد Azure. يجب أن يكون عمر المؤسسين 18 سنة فأكثر. يغلق التقديم في 28 فبراير 2027؛ راجع القواعد الرسمية لكل فئة.
+    needs: account
+    card: false
+    ends: 2027-02-28
+    url: https://imaginecup.microsoft.com
+    checked: 2026-11-17
+    tags:
+      - startup
+      - competition
+      - ai
+      - prizes
+  - id: cairo-runners-weekly
+    title: Cairo Runners weekly free run
+    title_ar: الجري الأسبوعي المجاني مع Cairo Runners
+    provider: Cairo Runners
+    category: events
+    type: free
+    summary: Egypt's biggest running community has organised a free group run every Friday morning since 2012, starting at about 6:00 in a different Cairo neighbourhood each week. Any level is welcome; the meeting point is announced on their website and social pages during the week.
+    summary_ar: أكبر مجتمع للجري في مصر ينظم جرياً جماعياً مجانياً كل جمعة صباحاً منذ 2012، يبدأ نحو السادسة صباحاً في حي مختلف من القاهرة كل أسبوع. مناسب لكل المستويات، ويُعلن مكان التجمع على موقعهم وصفحاتهم خلال الأسبوع.
+    needs: none
+    card: false
+    url: https://www.cairorunners.com
+    checked: 2026-11-17
+    tags:
+      - running
+      - fitness
+      - sport
+      - gym
+      - community
+    event:
+      mode: in-person
+      country: EG
+      city: Cairo
+      city_ar: القاهرة
+      venue: A different neighbourhood each week
+      schedule: Every Friday, about 6:00
+      schedule_ar: كل جمعة، نحو السادسة صباحاً
+  - id: global-game-jam-2027
+    title: Global Game Jam 2027
+    title_ar: Global Game Jam 2027
+    provider: Global Game Jam
+    category: events
+    type: free
+    summary: The world's biggest game-making weekend, in more than 100 countries. Teams build a game in 48 hours around a secret theme, and no experience is needed. Join an in-person jam site near you (in Egypt, ITI at Smart Village has hosted one every year since 2011) or an online one. Jammer sign-up opens on 1 December.
+    summary_ar: أكبر ماراثون لصناعة الألعاب في العالم، في أكثر من 100 دولة. تبني الفرق لعبة خلال 48 ساعة حول موضوع سري، ولا تحتاج خبرة سابقة. انضم إلى موقع حضوري قريب منك (في مصر استضاف معهد ITI في القرية الذكية موقعاً كل عام منذ 2011) أو إلى موقع أونلاين. يفتح تسجيل المشاركين في 1 ديسمبر.
+    needs: account
+    card: false
+    url: https://globalgamejam.org
+    checked: 2026-11-17
+    tags:
+      - gaming
+      - game-dev
+      - jam
+      - coding
+      - art
+    event:
+      starts: 2027-01-25
+      ends: 2027-01-31
+      mode: online
+  - id: benha-devfest-2026
+    title: GDG Benha DevFest 2026
+    title_ar: DevFest بنها 2026
+    provider: GDG Benha
+    category: events
+    type: event
+    summary: "Google Developer Groups' yearly community day in Benha: talks and workshops on Android, web, cloud and AI, run by local developers. Open the page for the agenda and how to register."
+    summary_ar: "اليوم السنوي لمجتمع مطوري جوجل في بنها: محاضرات وورش عن أندرويد والويب والسحابة والذكاء الاصطناعي يقدمها مطورون محليون. افتح الصفحة لمعرفة البرنامج وطريقة التسجيل."
+    needs: none
+    card: false
+    url: https://dev.events/conferences/gdg-benha-dev-fest-2026-ihuuvmbs
+    checked: 2026-11-18
+    tags:
+      - tech
+      - devfest
+      - google
+      - community
+      - coding
+    event:
+      starts: 2026-11-28
+      ends: 2026-11-28
+      mode: in-person
+      country: EG
+      city: Benha
+      city_ar: بنها
+  - id: new-cairo-devfest-2026
+    title: DevFest New Cairo '26
+    title_ar: DevFest القاهرة الجديدة 2026
+    provider: GDG New Cairo
+    category: events
+    type: event
+    summary: "Google Developer Groups' yearly community day in New Cairo: talks and workshops on Android, web, cloud and AI, run by local developers. Open the page for the agenda and how to register."
+    summary_ar: "اليوم السنوي لمجتمع مطوري جوجل في القاهرة الجديدة: محاضرات وورش عن أندرويد والويب والسحابة والذكاء الاصطناعي يقدمها مطورون محليون. افتح الصفحة لمعرفة البرنامج وطريقة التسجيل."
+    needs: none
+    card: false
+    url: https://gdg.community.dev/e/m4sr4g/
+    checked: 2026-11-27
+    tags:
+      - tech
+      - devfest
+      - google
+      - community
+      - coding
+    event:
+      starts: 2026-12-12
+      ends: 2026-12-12
+      mode: in-person
+      country: EG
+      city: New Cairo
+      city_ar: القاهرة الجديدة
+  - id: assiut-devfest-2026
+    title: DevFest Assiut 2026
+    title_ar: DevFest أسيوط 2026
+    provider: GDG Assiut
+    category: events
+    type: event
+    summary: "Google Developer Groups' yearly community day in Assiut: talks and workshops on Android, web, cloud and AI, run by local developers. Open the page for the agenda and how to register."
+    summary_ar: "اليوم السنوي لمجتمع مطوري جوجل في أسيوط: محاضرات وورش عن أندرويد والويب والسحابة والذكاء الاصطناعي يقدمها مطورون محليون. افتح الصفحة لمعرفة البرنامج وطريقة التسجيل."
+    needs: none
+    card: false
+    url: https://gdg.community.dev/e/m2rcrc/
+    checked: 2026-11-27
+    tags:
+      - tech
+      - devfest
+      - google
+      - community
+      - coding
+    event:
+      starts: 2026-12-09
+      ends: 2026-12-10
+      mode: in-person
+      country: EG
+      city: Assiut
+      city_ar: أسيوط
+  - id: alexandria-devfest-kickoff-2026
+    title: Alexandria DevFest 2026 Kickoff
+    title_ar: افتتاح DevFest الإسكندرية 2026
+    provider: GDG Alexandria
+    category: events
+    type: event
+    summary: "Google Developer Groups' yearly community day in Alexandria: talks and workshops on Android, web, cloud and AI, run by local developers. Open the page for the agenda and how to register."
+    summary_ar: "اليوم السنوي لمجتمع مطوري جوجل في الإسكندرية: محاضرات وورش عن أندرويد والويب والسحابة والذكاء الاصطناعي يقدمها مطورون محليون. افتح الصفحة لمعرفة البرنامج وطريقة التسجيل."
+    needs: none
+    card: false
+    url: https://dev.events/conferences/alexandria-dev-fest-2026-kickoff-zin647uk
+    checked: 2026-11-18
+    tags:
+      - tech
+      - devfest
+      - google
+      - community
+      - coding
+    event:
+      starts: 2026-12-12
+      ends: 2026-12-12
+      mode: in-person
+      country: EG
+      city: Alexandria
+      city_ar: الإسكندرية
+  - id: cairo-devfest-26-dec-12
+    title: DevFest'26 Cairo
+    title_ar: DevFest 2026 القاهرة (12 ديسمبر)
+    provider: Google Developer Groups
+    category: events
+    type: event
+    summary: "Google Developer Groups' yearly community day in Cairo: talks and workshops on Android, web, cloud and AI, run by local developers. Open the page for the agenda and how to register."
+    summary_ar: "اليوم السنوي لمجتمع مطوري جوجل في القاهرة: محاضرات وورش عن أندرويد والويب والسحابة والذكاء الاصطناعي يقدمها مطورون محليون. افتح الصفحة لمعرفة البرنامج وطريقة التسجيل."
+    needs: none
+    card: false
+    url: https://dev.events/conferences/dev-fest-26-mnaocjmm
+    checked: 2026-11-18
+    tags:
+      - tech
+      - devfest
+      - google
+      - community
+      - coding
+    event:
+      starts: 2026-12-12
+      ends: 2026-12-12
+      mode: in-person
+      country: EG
+      city: Cairo
+      city_ar: القاهرة
+  - id: alexandria-devfest-2026
+    title: Alexandria DevFest 2026
+    title_ar: DevFest الإسكندرية 2026
+    provider: GDG Alexandria
+    category: events
+    type: event
+    summary: "Google Developer Groups' yearly community day in Alexandria: talks and workshops on Android, web, cloud and AI, run by local developers. Open the page for the agenda and how to register."
+    summary_ar: "اليوم السنوي لمجتمع مطوري جوجل في الإسكندرية: محاضرات وورش عن أندرويد والويب والسحابة والذكاء الاصطناعي يقدمها مطورون محليون. افتح الصفحة لمعرفة البرنامج وطريقة التسجيل."
+    needs: none
+    card: false
+    url: https://dev.events/conferences/alexandria-dev-fest-2026-h4tgopcy
+    checked: 2026-11-18
+    tags:
+      - tech
+      - devfest
+      - google
+      - community
+      - coding
+    event:
+      starts: 2026-12-26
+      ends: 2026-12-26
+      mode: in-person
+      country: EG
+      city: Alexandria
+      city_ar: الإسكندرية
+  - id: cairo-dreamin-2027
+    title: Cairo Dreamin' 2027
+    title_ar: Cairo Dreamin' 2027
+    provider: Salesforce community, Cairo
+    category: events
+    type: event
+    summary: A community-run Salesforce conference in Cairo with talks for admins, developers and students who want to start a Salesforce career. Open the page for tickets and the agenda.
+    summary_ar: مؤتمر مجتمعي عن Salesforce في القاهرة، بمحاضرات للمسؤولين والمطورين والطلاب الراغبين في بدء مسار مهني مع Salesforce. افتح الصفحة لمعرفة التذاكر والبرنامج.
+    needs: none
+    card: false
+    url: https://dev.events/conferences/cairo-dreamin-2027-af9uoewv
+    checked: 2026-11-18
+    tags:
+      - tech
+      - salesforce
+      - career
+      - conference
+    event:
+      starts: 2027-01-30
+      ends: 2027-01-30
+      mode: in-person
+      country: EG
+      city: Cairo
+      city_ar: القاهرة
+  - id: devopsdays-cairo-2027
+    title: Devopsdays Cairo
+    title_ar: Devopsdays القاهرة
+    provider: Devopsdays
+    category: events
+    type: event
+    summary: The Cairo edition of devopsdays, the worldwide community conference about DevOps, cloud and software delivery. Open the page for the date, tickets and call for talks.
+    summary_ar: نسخة القاهرة من devopsdays، المؤتمر المجتمعي العالمي عن DevOps والسحابة وتسليم البرمجيات. افتح الصفحة لمعرفة الموعد والتذاكر.
+    needs: none
+    card: false
+    url: https://dev.events/conferences/devopsdays-cairo-3lk7z2cm
+    checked: 2026-11-18
+    tags:
+      - tech
+      - devops
+      - cloud
+      - conference
+    event:
+      starts: 2027-09-25
+      ends: 2027-09-25
+      mode: in-person
+      country: EG
+      city: Cairo
+      city_ar: القاهرة
+  - id: amazon-prime-student
+    title: "Amazon Prime Student: 6 months free"
+    title_ar: "أمازون برايم للطلاب: 6 أشهر مجاناً"
+    provider: Amazon
+    category: shopping
+    type: trial
+    summary: Six months of Prime free for college students (free delivery, Prime Video, music and more), then Prime at about half price. Sign up with your school email. UK students use amazon.co.uk/student.
+    summary_ar: ستة أشهر من برايم مجاناً لطلاب الجامعات (توصيل مجاني وPrime Video وموسيقى والمزيد)، ثم برايم بنحو نصف السعر. سجّل ببريدك الجامعي. طلاب بريطانيا يستخدمون amazon.co.uk/student.
+    needs: school-email
+    card: true
+    trial_days: 180
+    where:
+      - US
+      - GB
+    url: https://www.amazon.com/joinstudent
+    checked: 2026-11-20
+    tags:
+      - prime
+      - delivery
+      - prime video
+      - shopping
+      - student
+  - id: nike-student-discount
+    title: "Nike student discount: 10% off"
+    title_ar: "خصم نايكي للطلاب: 10%"
+    provider: Nike
+    category: shopping
+    type: student-discount
+    summary: Verify your student status with SheerID and get a single-use code for 10% off most items on Nike.com and the Nike App. Each code lasts two weeks. Only in the countries Nike lists on its page.
+    summary_ar: أثبت أنك طالب عبر SheerID واحصل على كود يُستخدم مرة واحدة بخصم 10% على معظم المنتجات في موقع وتطبيق نايكي. كل كود صالح لأسبوعين. متاح فقط في الدول المذكورة في صفحة نايكي.
+    needs: student-proof
+    card: false
+    discount: 10
+    where: selected
+    url: https://www.nike.com/help/a/student-discount
+    checked: 2026-11-20
+    tags:
+      - shoes
+      - sportswear
+      - clothes
+      - fashion
+  - id: asos-student-discount
+    title: "ASOS student discount: 10% off"
+    title_ar: "خصم ASOS للطلاب: 10%"
+    provider: ASOS
+    category: shopping
+    type: student-discount
+    summary: 10% off ASOS fashion for students aged 16+ in school, college, university or an apprenticeship. Verify with SheerID from your ASOS account, then use your code at checkout.
+    summary_ar: خصم 10% على أزياء ASOS للطلاب من عمر 16 سنة في المدرسة أو الجامعة أو التدريب المهني. أثبت أنك طالب عبر SheerID من حسابك في ASOS ثم استخدم الكود عند الدفع.
+    needs: student-proof
+    card: false
+    discount: 10
+    where:
+      - GB
+      - IE
+      - US
+      - AU
+      - FR
+      - DE
+      - IT
+      - ES
+      - SE
+      - DK
+      - NL
+      - AT
+      - BE
+      - CH
+      - HK
+      - SG
+      - NZ
+    url: https://www.asos.com/customer-care/payment-promos-gift-vouchers/do-you-offer-a-discount-or-promo-for-students
+    checked: 2026-11-20
+    tags:
+      - clothes
+      - fashion
+      - shoes
+  - id: uber-one-students
+    title: "Uber One for Students: 4 weeks free"
+    title_ar: "Uber One للطلاب: 4 أسابيع مجاناً"
+    provider: Uber
+    category: shopping
+    type: trial
+    summary: "Students 18+ get 4 weeks of Uber One free: $0 delivery fee on eligible Uber Eats orders and savings on rides. After that it continues at a student price (US $4.99 a month). Verified with SheerID."
+    summary_ar: "الطلاب من عمر 18 سنة يحصلون على 4 أسابيع من Uber One مجاناً: توصيل بدون رسوم على طلبات Uber Eats المؤهلة وتوفير على الرحلات. بعدها يستمر بسعر الطلاب (4.99 دولار شهرياً في أمريكا). التحقق عبر SheerID."
+    needs: student-proof
+    card: true
+    trial_days: 28
+    where: selected
+    url: https://www.uber.com/uber-one/student
+    checked: 2026-11-20
+    tags:
+      - food
+      - delivery
+      - rides
+      - uber eats
+  - id: apple-education-pricing
+    title: Apple education pricing
+    title_ar: أسعار أبل التعليمية
+    provider: Apple
+    category: tech
+    type: student-discount
+    summary: University students (and parents buying for them) and teachers pay less for Mac, iPad, Apple Watch and some accessories all year in Apple's Education Store. Back to School adds a gift in summer. Not for school-age students.
+    summary_ar: طلاب الجامعات (والآباء الذين يشترون لهم) والمعلمون يدفعون أقل لأجهزة ماك وآيباد وApple Watch وبعض الملحقات طوال العام في متجر أبل التعليمي. عرض العودة للدراسة يضيف هدية في الصيف. غير متاح لطلاب المدارس.
+    needs: student-proof
+    card: false
+    where: selected
+    url: https://www.apple.com/us-edu/store
+    checked: 2026-11-20
+    tags:
+      - mac
+      - ipad
+      - laptop
+      - apple
+      - macbook
+  - id: samsung-education-store
+    title: "Samsung Education Store: up to 30% off"
+    title_ar: "متجر سامسونج التعليمي: خصم حتى 30%"
+    provider: Samsung
+    category: tech
+    type: student-discount
+    summary: Students and teachers save up to 30% on Galaxy phones, tablets, laptops and more after signing up with a school email. Samsung runs an Education Store in many countries, including the US, Saudi Arabia and Malaysia.
+    summary_ar: الطلاب والمعلمون يوفرون حتى 30% على هواتف وأجهزة Galaxy اللوحية واللابتوب وغيرها بعد التسجيل ببريد المدرسة أو الجامعة. لسامسونج متجر تعليمي في دول كثيرة منها أمريكا والسعودية وماليزيا.
+    needs: school-email
+    card: false
+    where: selected
+    url: https://www.samsung.com/us/shop/offer-program/education/
+    checked: 2026-11-20
+    tags:
+      - galaxy
+      - phone
+      - tablet
+      - laptop
+      - samsung
+  - id: affinity-free
+    title: Affinity, free design and photo app
+    title_ar: أفينيتي، برنامج تصميم وصور مجاني
+    provider: Canva
+    category: apps
+    type: free
+    summary: Affinity Photo, Designer and Publisher are now one professional app, free for everyone on Windows and Mac. You only need a free Canva account. The AI tools inside need Canva Premium.
+    summary_ar: برامج Affinity Photo وDesigner وPublisher أصبحت برنامجاً احترافياً واحداً مجانياً للجميع على ويندوز وماك. تحتاج فقط حساب Canva مجاني. أدوات الذكاء الاصطناعي داخله تحتاج Canva Premium.
+    needs: account
+    card: false
+    where: worldwide
+    url: https://www.affinity.studio/
+    checked: 2026-11-20
+    tags:
+      - design
+      - photo
+      - photoshop
+      - illustrator
+      - graphics
+  - id: miro-education
+    title: Miro Education plan
+    title_ar: خطة Miro التعليمية
+    provider: Miro
+    category: apps
+    type: student-free
+    summary: "Free online whiteboard plan for students and teachers for 2 years: unlimited boards, up to 10 team members, templates and monthly AI credits. Apply as a student on the page."
+    summary_ar: "خطة سبورة إلكترونية مجانية للطلاب والمعلمين لمدة سنتين: لوحات بلا حدود وحتى 10 أعضاء في الفريق وقوالب ورصيد ذكاء اصطناعي شهري. قدّم كطالب من الصفحة."
+    needs: student-proof
+    card: false
+    where: worldwide
+    url: https://miro.com/education-whiteboard/
+    checked: 2026-11-20
+    tags:
+      - whiteboard
+      - teamwork
+      - projects
+      - brainstorm
+  - id: ableton-education
+    title: "Ableton Live: 50% off for students"
+    title_ar: "Ableton Live: خصم 50% للطلاب"
+    provider: Ableton
+    category: apps
+    type: student-discount
+    summary: Half price on a new Ableton Live Intro, Standard or Suite license for full-time students 18+ and teachers. Upload your student or teacher ID after buying; checks usually take one business day.
+    summary_ar: نصف السعر على ترخيص جديد لـ Ableton Live Intro أو Standard أو Suite للطلاب المتفرغين من عمر 18 سنة والمعلمين. ارفع بطاقة الطالب أو المعلم بعد الشراء، والتحقق يستغرق عادة يوم عمل واحد.
+    needs: student-proof
+    card: false
+    discount: 50
+    where: worldwide
+    url: https://www.ableton.com/en/shop/education/
+    checked: 2026-11-20
+    tags:
+      - music
+      - production
+      - audio
+      - daw
+  - id: bitwarden-free
+    title: Bitwarden password manager
+    title_ar: مدير كلمات المرور Bitwarden
+    provider: Bitwarden
+    category: apps
+    type: free
+    summary: Keep all your passwords safe in one place, free forever, with unlimited passwords and devices. Works on phones, computers and browsers.
+    summary_ar: احفظ كل كلمات المرور بأمان في مكان واحد، مجاناً للأبد، بعدد غير محدود من كلمات المرور والأجهزة. يعمل على الهواتف والكمبيوتر والمتصفحات.
+    needs: account
+    card: false
+    where: worldwide
+    url: https://bitwarden.com/pricing/
+    checked: 2026-11-20
+    tags:
+      - security
+      - passwords
+      - privacy
+  - id: zotero
+    title: Zotero research assistant
+    title_ar: مساعد الأبحاث Zotero
+    provider: Zotero
+    category: apps
+    type: free
+    summary: Free, open-source tool to collect, organize, annotate and cite your sources. Builds your bibliography in Word or Google Docs in any citation style.
+    summary_ar: أداة مجانية مفتوحة المصدر لجمع المراجع وتنظيمها والتعليق عليها والاستشهاد بها. تكتب قائمة المراجع في وورد أو مستندات جوجل بأي أسلوب توثيق.
+    needs: none
+    card: false
+    where: worldwide
+    url: https://www.zotero.org/
+    checked: 2026-11-20
+    tags:
+      - research
+      - citations
+      - references
+      - thesis
+  - id: tinkercad
+    title: Tinkercad 3D design and circuits
+    title_ar: Tinkercad للتصميم ثلاثي الأبعاد والدوائر
+    provider: Autodesk
+    category: courses
+    type: free
+    summary: Free in-browser app for 3D design, electronics circuits and coding. Great for a first 3D print or an Arduino project.
+    summary_ar: تطبيق مجاني في المتصفح للتصميم ثلاثي الأبعاد ودوائر الإلكترونيات والبرمجة. ممتاز لأول طباعة ثلاثية الأبعاد أو لمشروع أردوينو.
+    needs: account
+    card: false
+    where: worldwide
+    url: https://www.tinkercad.com/
+    checked: 2026-11-20
+    tags:
+      - 3d
+      - arduino
+      - electronics
+      - engineering
+  - id: geogebra
+    title: GeoGebra math apps
+    title_ar: تطبيقات الرياضيات GeoGebra
+    provider: GeoGebra
+    category: courses
+    type: free
+    summary: Free graphing, geometry, algebra, statistics and calculus tools in one place, with ready-made lessons. Works in the browser and on phones.
+    summary_ar: أدوات مجانية للرسوم البيانية والهندسة والجبر والإحصاء والتفاضل في مكان واحد، مع دروس جاهزة. تعمل في المتصفح وعلى الهواتف.
+    needs: none
+    card: false
+    where: worldwide
+    url: https://www.geogebra.org/
+    checked: 2026-11-20
+    tags:
+      - math
+      - graphing
+      - calculator
+      - geometry
+  - id: duolingo
+    title: Duolingo language lessons
+    title_ar: دروس اللغات من دولينجو
+    provider: Duolingo
+    category: courses
+    type: free
+    summary: Learn English, French, German, Spanish and dozens of other languages with short daily lessons, free. A paid plan removes ads but is not needed.
+    summary_ar: تعلّم الإنجليزية والفرنسية والألمانية والإسبانية وعشرات اللغات الأخرى بدروس يومية قصيرة مجاناً. الاشتراك المدفوع يزيل الإعلانات لكنه غير ضروري.
+    needs: none
+    card: false
+    where: worldwide
+    url: https://www.duolingo.com/
+    checked: 2026-11-20
+    tags:
+      - languages
+      - english
+      - french
+      - german
+  - id: headspace-student
+    title: "Headspace student plan: 85% off"
+    title_ar: "خطة Headspace للطلاب: خصم 85%"
+    provider: Headspace
+    category: health
+    type: student-discount
+    summary: Meditation, sleep and focus app for students 18+ for $9.99 a year while verified. Instant check with SheerID; no school email needed.
+    summary_ar: تطبيق للتأمل والنوم والتركيز للطلاب من عمر 18 سنة مقابل 9.99 دولار في السنة طوال فترة التحقق. تحقق فوري عبر SheerID دون الحاجة لبريد جامعي.
+    needs: student-proof
+    card: true
+    discount: 85
+    where:
+      - US
+      - GB
+      - AU
+      - CA
+      - FR
+      - PT
+      - ES
+      - DE
+    url: https://www.headspace.com/studentplan
+    checked: 2026-11-20
+    tags:
+      - meditation
+      - sleep
+      - focus
+      - mental health
+  - id: ynab-college
+    title: "YNAB budgeting app: free year for students"
+    title_ar: "تطبيق الميزانية YNAB: سنة مجانية للطلاب"
+    provider: YNAB
+    category: health
+    type: student-free
+    summary: College and university students, including grad and part-time students, get a free year of the YNAB budgeting app. Send proof of enrollment with your name, school and a date.
+    summary_ar: طلاب الكليات والجامعات، ومنهم طلاب الدراسات العليا والدراسة الجزئية، يحصلون على سنة مجانية من تطبيق الميزانية YNAB. أرسل إثبات القيد باسمك واسم الجامعة وتاريخ.
+    needs: student-proof
+    card: false
+    where: worldwide
+    url: https://www.ynab.com/college
+    checked: 2026-11-20
+    tags:
+      - money
+      - budget
+      - finance
+      - saving
+  - id: medito-free
+    title: Medito meditation app
+    title_ar: تطبيق التأمل Medito
+    provider: Medito Foundation
+    category: health
+    type: free
+    summary: Guided meditations, sleep stories and breathing exercises, completely free with no subscription.
+    summary_ar: تأملات موجّهة وقصص للنوم وتمارين تنفس، مجانية بالكامل دون اشتراك.
+    needs: none
+    card: false
+    where: worldwide
+    url: https://medito.app/
+    checked: 2026-11-20
+    tags:
+      - meditation
+      - sleep
+      - mental health
+      - calm
+  - id: insight-timer
+    title: Insight Timer meditation library
+    title_ar: مكتبة التأمل Insight Timer
+    provider: Insight Timer
+    category: health
+    type: free
+    summary: More than 300,000 free guided meditations, sleep tracks and talks, with no ads. A paid plan adds courses but is not needed.
+    summary_ar: أكثر من 300 ألف تأمل موجّه ومقطع للنوم ومحاضرة مجاناً ودون إعلانات. الاشتراك المدفوع يضيف دورات لكنه غير ضروري.
+    needs: none
+    card: false
+    where: worldwide
+    url: https://insighttimer.com/
+    checked: 2026-11-20
+    tags:
+      - meditation
+      - sleep
+      - mental health
+      - yoga
+  - id: spotify-premium-student
+    title: "Spotify Premium Student: about half price"
+    title_ar: "سبوتيفاي بريميوم للطلاب: بنحو نصف السعر"
+    provider: Spotify
+    category: entertainment
+    type: student-discount
+    summary: University students get Premium at a student price for up to 4 years, re-verifying every 12 months with SheerID. Only where Spotify offers the student plan; the page shows if your country has it.
+    summary_ar: طلاب الجامعات يحصلون على بريميوم بسعر الطلاب لمدة تصل إلى 4 سنوات، مع إعادة التحقق كل 12 شهراً عبر SheerID. متاح فقط في الدول التي يقدّم فيها سبوتيفاي خطة الطلاب، والصفحة توضح إن كانت دولتك منها.
+    needs: student-proof
+    card: true
+    where: selected
+    url: https://www.spotify.com/student/
+    checked: 2026-11-20
+    tags:
+      - music
+      - podcasts
+      - streaming
+  - id: youtube-premium-student
+    title: YouTube Premium student price
+    title_ar: يوتيوب بريميوم بسعر الطلاب
+    provider: YouTube
+    category: entertainment
+    type: student-discount
+    summary: YouTube without ads, with downloads, background play and YouTube Music, at a lower student price. Available in many countries, including Egypt. Verify through SheerID and renew every year.
+    summary_ar: يوتيوب بدون إعلانات مع التنزيل والتشغيل في الخلفية ويوتيوب ميوزك بسعر أقل للطلاب. متاح في دول كثيرة منها مصر. التحقق عبر SheerID والتجديد كل سنة.
+    needs: student-proof
+    card: true
+    where: selected
+    url: https://www.youtube.com/premium/student
+    checked: 2026-11-20
+    tags:
+      - video
+      - music
+      - no ads
+      - streaming
+  - id: apple-music-student
+    title: Apple Music student plan
+    title_ar: خطة أبل ميوزك للطلاب
+    provider: Apple
+    category: entertainment
+    type: student-discount
+    summary: Apple Music for university students at a lower monthly price (US $6.99 instead of $11.99) for up to four years. Verified through UNiDAYS. New subscribers get the first month free.
+    summary_ar: أبل ميوزك لطلاب الجامعات بسعر شهري أقل (6.99 دولار بدلاً من 11.99 في أمريكا) لمدة تصل إلى أربع سنوات. التحقق عبر UNiDAYS. المشتركون الجدد يحصلون على الشهر الأول مجاناً.
+    needs: student-proof
+    card: true
+    where: selected
+    url: https://www.apple.com/apple-music/
+    checked: 2026-11-20
+    tags:
+      - music
+      - streaming
+      - apple
+  - id: deezer-student
+    title: "Deezer Student: half price"
+    title_ar: "ديزر للطلاب: نصف السعر"
+    provider: Deezer
+    category: entertainment
+    type: student-discount
+    summary: One month free, then Deezer Premium at half price for 12 months, for college and university students aged 18 to 25 verified by UNiDAYS. One time per person.
+    summary_ar: شهر مجاني ثم ديزر بريميوم بنصف السعر لمدة 12 شهراً لطلاب الجامعات من 18 إلى 25 سنة بعد التحقق عبر UNiDAYS. مرة واحدة لكل شخص.
+    needs: student-proof
+    card: true
+    discount: 50
+    where:
+      - AR
+      - AU
+      - AT
+      - BE
+      - BR
+      - BG
+      - CA
+      - CL
+      - CO
+      - DK
+      - FR
+      - DE
+      - HU
+      - IT
+      - MX
+      - NL
+      - PL
+      - ZA
+      - ES
+      - SE
+      - CH
+      - GB
+      - US
+    url: https://www.deezer.com/en/offers/student
+    checked: 2026-11-20
+    tags:
+      - music
+      - streaming
+  - id: shahid-free
+    title: Shahid free plan
+    title_ar: الباقة المجانية في شاهد
+    provider: MBC Group
+    category: entertainment
+    type: free
+    summary: Watch a large library of Arabic series, Egyptian classics and MBC shows for free with ads in the Middle East and North Africa. VIP removes ads and adds exclusives.
+    summary_ar: شاهد مكتبة كبيرة من المسلسلات العربية والكلاسيكيات المصرية وبرامج MBC مجاناً مع إعلانات في الشرق الأوسط وشمال أفريقيا. اشتراك VIP يزيل الإعلانات ويضيف محتوى حصرياً.
+    needs: account
+    card: false
+    where: selected
+    url: https://shahid.mbc.net/
+    checked: 2026-11-20
+    tags:
+      - series
+      - movies
+      - arabic
+      - tv

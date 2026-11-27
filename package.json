@@ -1,0 +1,16 @@
+{
+  "name": "freebie-hub-offers",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "The offer list, in-person events and privacy policy for the Freebie Hub app, published on GitHub Pages.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --offline",
+    "links": "node scripts/check-links.mjs",
+    "test": "node --test tests/"
+  },
+  "dependencies": {
+    "yaml": "^2.8.1"
+  }
+}

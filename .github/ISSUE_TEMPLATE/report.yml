@@ -1,0 +1,29 @@
+name: Report a problem with an offer
+description: An offer has ended, the link is broken, or the details are wrong.
+title: "Problem: "
+labels: [report]
+body:
+  - type: input
+    id: offer
+    attributes:
+      label: Which offer?
+      description: The name shown in the app (the app fills this in when you tap "Report a problem").
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is wrong?
+      options:
+        - The offer has ended or is no longer free
+        - The link does not work
+        - It asked for a payment card but the app did not say so
+        - It is not available in my country
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details (optional)
+      description: Anything that helps, such as what the page says. Please do not include personal information.
