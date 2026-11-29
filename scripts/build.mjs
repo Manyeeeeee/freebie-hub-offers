@@ -12,6 +12,7 @@ import { ctftime } from './sources/ctftime.mjs';
 import { devEvents } from './sources/dev-events.mjs';
 import { gdg } from './sources/gdg.mjs';
 import { fetchJson } from './sources/common.mjs';
+import { addPictures, cleanImageUrl } from './pictures.mjs';
 
 const OFFLINE = process.argv.includes('--offline');
 const OUT = 'site';
@@ -123,6 +124,25 @@ for (const o of auto.filter((x) => x.event.mode === 'in-person').sort(soonest)) 
   byCountry.set(o.event.country, list);
 }
 
+// ---------- 3b. Preview pictures (the thumbnails on the app's cards) ----------
+// Each brand's own link-preview picture and icon. The cache is the pictures.json published by the last build,
+// so a page is opened at most every two weeks. Best effort: a page that does not answer keeps no picture.
+const pictureCache = {};
+if (!OFFLINE) {
+  try {
+    const last = await fetchJson(SITE_URL + 'pictures.json');
+    for (const [url, e] of Object.entries(last?.pages ?? {})) {
+      if (typeof url === 'string' && e && typeof e === 'object') {
+        pictureCache[url] = { at: Number(e.at) || 0, image: cleanImageUrl(e.image), logo: cleanImageUrl(e.logo) };
+      }
+    }
+  } catch { /* first build, or the site is down: start with an empty cache */ }
+  const withPictures = [...main, ...[...byCountry.values()].flat()];
+  const r = await addPictures(withPictures, pictureCache, { now: Date.now(), maxNew: 250 });
+  const shown = withPictures.filter((o) => o.image).length;
+  console.log(`pictures: ${shown} of ${withPictures.length} items have one (${r.checked} pages read${r.waiting ? `, ${r.waiting} left for the next build` : ''})`);
+}
+
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(`${OUT}/events`, { recursive: true });
 cpSync('static', OUT, { recursive: true });
@@ -131,5 +151,6 @@ write('offers.json', { v: 1, generated, count: main.length, offers: main });
 // Every country gets a file, so the app never sees a "not found" for a country with no events yet.
 for (const code of COUNTRY_CODES) write(`events/${code}.json`, { v: 1, country: code, generated, offers: byCountry.get(code) ?? [] });
 write('auto.json', { v: 1, generated, offers: auto });
+write('pictures.json', { v: 1, generated, pages: pictureCache });
 const inPerson = [...byCountry.values()].reduce((n, l) => n + l.length, 0);
 console.log(`site/: ${main.length} offers (${onlineAuto.length} automatic online events), ${inPerson} in-person events in ${byCountry.size} countries${OFFLINE ? ' [offline build]' : ''}`);
